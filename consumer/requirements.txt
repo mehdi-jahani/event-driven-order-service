@@ -1,0 +1,24 @@
+# Kafka consumer
+confluent-kafka==2.3.0
+kafka-python==2.0.2
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Redis
+redis==5.0.1
+hiredis==2.2.3
+
+# Config (for pydantic BaseSettings)
+pydantic-settings==2.1.0
+pydantic==2.5.0
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+structlog==23.2.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
